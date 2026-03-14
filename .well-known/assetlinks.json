@@ -3,9 +3,9 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.example.kfarzibad",
+      "package_name": "com.kf.ghunim",
       "sha256_cert_fingerprints": [
-        "11:22:33:44:55:66:77:88:99:00:AA:BB:CC:DD:EE:FF:11:22:33:44:55:66:77:88:99:00:11:22:33:44:55:66"
+        "EC:CF:E8:B5:C3:F2:E7:E9:BC:F4:16:B1:BB:EB:1D:BD:A4:B0:6C:AE:04:F9:A7:B7:07:6F:89:8C:32:73:A2:D0"
       ]
     }
   }
